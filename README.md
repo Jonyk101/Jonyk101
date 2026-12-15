@@ -39,7 +39,7 @@
 
 ## 🌍 나와 연결하기
 [![Gmail](https://img.shields.io/badge/이메일-보내기-red?style=flat-square&logo=Gmail&logoColor=white)](mailto:weaselh11@gmail.com)
-[![Notion](https://img.shields.io/badge/포트폴리오-Notion-000000?style=flat-square&logo=Notion&logoColor=white)](노션포트폴리오주소)
+[![Portfolio](https://img.shields.io/badge/포트폴리오-jonyk101.github.io-222222?style=flat-square&logo=GitHub%20Pages&logoColor=white)](https://jonyk101.github.io)
 
 ---
 
