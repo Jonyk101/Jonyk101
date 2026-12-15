@@ -28,17 +28,17 @@
 <div align="center">
 
   <!-- 깃허브 활동 통계 카드 -->
-  <img src="https://github-readme-stats.vercel.app/api?username=계정명&show_icons=true&theme=radical&hide_border=true" height="180px"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Jonyk101&show_icons=true&theme=radical&hide_border=true" height="180px"/>
 
   <!-- 가장 많이 사용한 언어 카드 -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=계정명&layout=compact&theme=radical&hide_border=true" height="180px"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jonyk101&layout=compact&theme=radical&hide_border=true" height="180px"/>
 
 </div>
 
 ---
 
 ## 🌍 나와 연결하기
-[![Gmail](https://img.shields.io/badge/이메일-보내기-red?style=flat-square&logo=Gmail&logoColor=white)](mailto:메일주소)
+[![Gmail](https://img.shields.io/badge/이메일-보내기-red?style=flat-square&logo=Gmail&logoColor=white)](mailto:weaselh11@gmail.com)
 [![Notion](https://img.shields.io/badge/포트폴리오-Notion-000000?style=flat-square&logo=Notion&logoColor=white)](노션포트폴리오주소)
 
 ---
